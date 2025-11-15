@@ -1,0 +1,8 @@
+localStorage.setItem("token", "TEMP_BYPASS_TOKEN");
+localStorage.setItem("user", JSON.stringify({
+  _id: "000000000000000000000000",
+  email: "test@example.com",
+  nickname: "Sourav",
+  fullname: "Test User",
+  img: "👨"
+}));
